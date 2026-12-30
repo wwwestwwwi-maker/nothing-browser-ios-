@@ -59,3 +59,5 @@ NothingBrowser/
   Sheets.swift               меню, вкладки, закладки, история, настройки
   Theme.swift                тема Nothing, точечный шрифт
 ```
+
+<!-- build retry 2026-12-30: first run cancelled in the macos-15-intel queue -->
